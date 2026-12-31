@@ -8,13 +8,13 @@ This repo is the public index of that archive. The mirrors themselves stay priva
 
 ## What the archive holds, December 30, 2026
 
-- **1,387** private mirror repos, **56.3 GB** in total
+- **1,388** private mirror repos, **56.3 GB** in total
 - **1,371** fully archived, full history and latest release
 - **8** file archives, for build-only or file-only projects, kept as files with porter credit
 - **7** parked, listed openly below
-- **1** pending fill, mirror created and filling now
+- **2** pending fill, mirrors created and filling now
 
-The full list, repo by repo: [ARCHIVE.md](ARCHIVE.md), or machine readable in [archive.json](archive.json).
+The full list, repo by repo: [ARCHIVE.md](ARCHIVE.md), or machine readable in [archive.json](archive.json). Every entry carries its PID, the port's permanent ID in the Switch Ports Daily catalogue registry, the same ID the catalogue uses, so an archive copy and its catalogue card can always be matched. 1,356 of the 1,388 mirrors carry a PID; the rest are file archives and the catalogue's own self-mirror, which have no registry entry of their own.
 
 ## Parked, and why
 
