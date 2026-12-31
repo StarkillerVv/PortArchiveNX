@@ -1,6 +1,6 @@
 # The archive, full list
 
-Every repository the PortArchiveNX preservation archive holds, as of December 30, 2026. 1388 private mirror repos under the [switch-ports-daily](https://github.com/switch-ports-daily) archive account, 56.3 GB in total. Full history in each mirror, latest release only.
+Every repository the PortArchiveNX preservation archive holds, as of December 31, 2026. 1401 private mirror repos under the [switch-ports-daily](https://github.com/switch-ports-daily) archive account, 57.0 GB in total. Full history in each mirror, latest release only.
 
 PID is the port's permanent ID in the Switch Ports Daily catalogue registry (port-ids.json), the same ID the catalogue uses. A mirror with several PIDs serves several catalogue entries. A blank PID means the mirror has no registry entry of its own, file archives and the catalogue's own self-mirror are in that case.
 
@@ -38,6 +38,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | m00039 | [Insektaure/pkHouse](https://github.com/Insektaure/pkHouse) | switch-ports-daily/Insektaure--pkHouse | Archived | 2.3.5 |
 | m00040 | [TKMM-Team/TKMM-NX](https://github.com/TKMM-Team/TKMM-NX) | switch-ports-daily/TKMM-Team--TKMM-NX | Archived | v2.2.4 |
 | m00041 | [electrotamp/ToTK-Save-Editor-App](https://github.com/electrotamp/ToTK-Save-Editor-App) | switch-ports-daily/electrotamp--ToTK-Save-Editor-App | Archived | v1.0.1 |
+| m00044 | [rashevskyv/ZeldaTotK-Ukrainian-translation](https://github.com/rashevskyv/ZeldaTotK-Ukrainian-translation) | switch-ports-daily/rashevskyv--ZeldaTotK-Ukrainian-translation | Archived | v5 |
 | m00045 | [tmouh/acnh-60fps](https://github.com/tmouh/acnh-60fps) | switch-ports-daily/tmouh--acnh-60fps | Archived | v1.4.6 |
 | m00046 | [chatelp/ACNH-Power-Pockets](https://github.com/chatelp/ACNH-Power-Pockets) | switch-ports-daily/chatelp--ACNH-Power-Pockets | Archived | v1.4.1 |
 | m00047 | [granule256/isaac-mod-runtime](https://github.com/granule256/isaac-mod-runtime) | switch-ports-daily/granule256--isaac-mod-runtime | Archived | v2.0.0 |
@@ -68,6 +69,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | m00080 | [brendongl/hidden-in-plain-sight-8-players](https://github.com/brendongl/hidden-in-plain-sight-8-players) | switch-ports-daily/brendongl--hidden-in-plain-sight-8-players | Archived | v0.1.0 |
 | m00081 | [JediSolar1/elsa-modloader](https://github.com/JediSolar1/elsa-modloader) | switch-ports-daily/JediSolar1--elsa-modloader | Archived |  |
 | m00083 | [lsmsmx/MikuMikuSwitchPlugin](https://github.com/lsmsmx/MikuMikuSwitchPlugin) | switch-ports-daily/lsmsmx--MikuMikuSwitchPlugin | Archived | ft_ui |
+| m00085 | [rsc-pl/Tokimeki-Memorial-Human-Overhaul](https://github.com/rsc-pl/Tokimeki-Memorial-Human-Overhaul) | switch-ports-daily/rsc-pl--Tokimeki-Memorial-Human-Overhaul | Archived | v0.6.0 |
 | p00001 | [daitama/re_tasm-nx](https://github.com/daitama/re_tasm-nx) | switch-ports-daily/daitama--re_tasm-nx | Archived | v1.1.0 |
 | p00002 | [kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch) | switch-ports-daily/kabba536--The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch | Archived | v0.1.0 |
 | p00003 | [slicey64/rehatched-nx](https://github.com/slicey64/rehatched-nx) | switch-ports-daily/slicey64--rehatched-nx | Archived | release |
@@ -1351,14 +1353,21 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | p01377 | [thcolin/cod2-nx](https://github.com/thcolin/cod2-nx) | switch-ports-daily/thcolin--cod2-nx | Archived |  |
 | p01378 | [Horraizer/th4_switch](https://github.com/Horraizer/th4_switch) | switch-ports-daily/Horraizer--th4_switch | Archived | v0.1 |
 | p01379 | [Chazq2023/DAO2-NX](https://github.com/Chazq2023/DAO2-NX) | switch-ports-daily/Chazq2023--DAO2-NX | Archived | v0.1.0 |
-| p01383 | [ip-xc/razor-nx](https://github.com/ip-xc/razor-nx) | switch-ports-daily/ip-xc--razor-nx | Pending fill | v0.1 |
+| p01380 | [Spawnn-7/FIFA-16-nx](https://github.com/Spawnn-7/FIFA-16-nx) | switch-ports-daily/Spawnn-7--FIFA-16-nx | Archived |  |
+| p01381 | [digdat0/nxcaa2014](https://github.com/digdat0/nxcaa2014) | switch-ports-daily/digdat0--nxcaa2014 | Archived | v1.0.0 |
+| p01382 | [NeverStock/nfs4-recomp](https://github.com/NeverStock/nfs4-recomp) | switch-ports-daily/NeverStock--nfs4-recomp | Archived | v0.2.2 |
+| p01383 | [ip-xc/razor-nx](https://github.com/ip-xc/razor-nx) | switch-ports-daily/ip-xc--razor-nx | Archived | v0.1 |
 | p01384 | [Horraizer/nfsu_switch](https://github.com/Horraizer/nfsu_switch) | switch-ports-daily/Horraizer--nfsu_switch | Archived | ports-56 |
+| p01385 | [samuelcaldas/sims2-switch-recomp](https://github.com/samuelcaldas/sims2-switch-recomp) | switch-ports-daily/samuelcaldas--sims2-switch-recomp | Archived |  |
 | p01386 | [jackunodev/spore-nx](https://github.com/jackunodev/spore-nx) | switch-ports-daily/jackunodev--spore-nx | Archived |  |
 | p01387 | [ArnoldDeRuiter/Four-Swords-Adventures-Reunited](https://github.com/ArnoldDeRuiter/Four-Swords-Adventures-Reunited) | switch-ports-daily/ArnoldDeRuiter--Four-Swords-Adventures-Reunited | Archived | port-v4.0.0 |
 | p01388 | [penettrator/gta4-nx](https://github.com/penettrator/gta4-nx) | switch-ports-daily/penettrator--gta4-nx | Archived | v1.0.0 |
+| p01389 | [boraeskicioglu/sonic-free-riders-nx](https://github.com/boraeskicioglu/sonic-free-riders-nx) | switch-ports-daily/boraeskicioglu--sonic-free-riders-nx | Archived | v1.0.0 |
 | p01390 | [guivillar/uncharted-golden-abyss-nx](https://github.com/guivillar/uncharted-golden-abyss-nx) | switch-ports-daily/guivillar--uncharted-golden-abyss-nx | Archived | v0.13.0 |
+| p01391 | [Wivi2013/midway-nx](https://github.com/Wivi2013/midway-nx) | switch-ports-daily/Wivi2013--midway-nx | Archived | 1.0.1 |
 | p01392 | [themperr0r/ac1-nx](https://github.com/themperr0r/ac1-nx) | switch-ports-daily/themperr0r--ac1-nx | Archived |  |
 | p01393 | [MysteriousAeon/rayman3-hd-recompiled](https://github.com/MysteriousAeon/rayman3-hd-recompiled) | switch-ports-daily/MysteriousAeon--rayman3-hd-recompiled | Archived | v2.0.0 |
+| p01394 | [makaka393/watchdogs-nx](https://github.com/makaka393/watchdogs-nx) | switch-ports-daily/makaka393--watchdogs-nx | Archived | v1.2.0 |
 | p01395 | [VadimVF2312/watch-dogs-2-nx](https://github.com/VadimVF2312/watch-dogs-2-nx) | switch-ports-daily/VadimVF2312--watch-dogs-2-nx | Archived |  |
 | p01396 | [dxmxlxtxxn/undress-tournament-switch](https://github.com/dxmxlxtxxn/undress-tournament-switch) | switch-ports-daily/dxmxlxtxxn--undress-tournament-switch | Archived |  |
 | p01397 | [BanhMi93P/hyper-front-nx](https://github.com/BanhMi93P/hyper-front-nx) | switch-ports-daily/BanhMi93P--hyper-front-nx | Archived | v1.0 |
@@ -1391,6 +1400,10 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 |  | [saekaze/th14-switch](https://github.com/saekaze/th14-switch) | switch-ports-daily/saekaze--th14-switch | Archived | v1.00b-r1 |
 |  | [saekaze/th15-switch](https://github.com/saekaze/th15-switch) | switch-ports-daily/saekaze--th15-switch | Archived | v1.00b-r3 |
 |  | [saekaze/th16-switch](https://github.com/saekaze/th16-switch) | switch-ports-daily/saekaze--th16-switch | Archived | v1.00a-r1 |
+|  | [StarkillerVv/falloutnvve-nro](https://github.com/StarkillerVv/falloutnvve-nro) | switch-ports-daily/StarkillerVv--falloutnvve-nro | Archived | v1.0 |
+|  | [StarkillerVv/PortArchiveNX](https://github.com/StarkillerVv/PortArchiveNX) | switch-ports-daily/StarkillerVv--PortArchiveNX | Archived |  |
+|  | [StarkillerVv/PortHubNX](https://github.com/StarkillerVv/PortHubNX) | switch-ports-daily/StarkillerVv--PortHubNX | Archived | v0.7.1 |
+|  | [StarkillerVv/porthubnx-data](https://github.com/StarkillerVv/porthubnx-data) | switch-ports-daily/StarkillerVv--porthubnx-data | Archived |  |
 |  | [StarkillerVv/switch-ports-daily](https://github.com/StarkillerVv/switch-ports-daily) | switch-ports-daily/StarkillerVv--switch-ports-daily | Archived |  |
 |  | [toniisound/oracles-nx](https://github.com/toniisound/oracles-nx) | switch-ports-daily/toniisound--oracles-nx | Archived | 1.0 |
 |  | [whylurking/IsaacRecomp](https://github.com/whylurking/IsaacRecomp) | switch-ports-daily/whylurking--IsaacRecomp | Archived | v1.8.0 |

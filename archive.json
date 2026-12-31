@@ -1,15 +1,15 @@
 {
- "generated": "December 30, 2026",
+ "generated": "December 31, 2026",
  "archive_account": "switch-ports-daily",
- "total_repos": 1388,
- "total_size_gb": 56.3,
+ "total_repos": 1401,
+ "total_size_gb": 57.0,
  "counts": {
-  "Archived": 1371,
+  "Archived": 1385,
   "Parked": 7,
-  "Pending fill": 2,
+  "Pending fill": 1,
   "File archive": 8
  },
- "repos_with_catalogue_pid": 1356,
+ "repos_with_catalogue_pid": 1365,
  "repos": [
   {
    "pids": [
@@ -432,6 +432,19 @@
   },
   {
    "pids": [
+    "m00044"
+   ],
+   "original": "rashevskyv/ZeldaTotK-Ukrainian-translation",
+   "archive": "switch-ports-daily/rashevskyv--ZeldaTotK-Ukrainian-translation",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v5",
+   "head": "47e2e902ef3a52f252aae01bd08f9ef517416305",
+   "size_mb": 70.9,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [
     "m00045"
    ],
    "original": "tmouh/acnh-60fps",
@@ -819,6 +832,19 @@
    "head": "366c34bd37ee3ee9ec2065a4cf0fe43ff69f7ca2",
    "size_mb": 2.0,
    "mirror_created": "2026-12-28"
+  },
+  {
+   "pids": [
+    "m00085"
+   ],
+   "original": "rsc-pl/Tokimeki-Memorial-Human-Overhaul",
+   "archive": "switch-ports-daily/rsc-pl--Tokimeki-Memorial-Human-Overhaul",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v0.6.0",
+   "head": "1663e30e1c853d17b875199a30e3b5ab5dea63c0",
+   "size_mb": 35.8,
+   "mirror_created": "2026-12-31"
   },
   {
    "pids": [
@@ -5581,7 +5607,7 @@
    "note": "",
    "latest_release_kept": "v1.0.0",
    "head": "f3ba4a10cdbba2e39aeafcf073285060d436cc96",
-   "size_mb": 0.0,
+   "size_mb": 7.6,
    "mirror_created": "2026-12-31"
   },
   {
@@ -9934,7 +9960,7 @@
    "note": "",
    "latest_release_kept": "v1.0",
    "head": "7ea78f832784a01381a4ee17c2473e287835475c",
-   "size_mb": 0.0,
+   "size_mb": 5.2,
    "mirror_created": "2026-12-31"
   },
   {
@@ -17511,7 +17537,7 @@
    "note": "",
    "latest_release_kept": "",
    "head": "29d8bddc7af127382eb7c944dbd67eee6311be08",
-   "size_mb": 0.0,
+   "size_mb": 9.0,
    "mirror_created": "2026-12-31"
   },
   {
@@ -17537,7 +17563,46 @@
    "note": "",
    "latest_release_kept": "v0.1.0",
    "head": "3c0b4b2398b7505e1693b423e190511182dd682b",
-   "size_mb": 0.0,
+   "size_mb": 9.2,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [
+    "p01380"
+   ],
+   "original": "Spawnn-7/FIFA-16-nx",
+   "archive": "switch-ports-daily/Spawnn-7--FIFA-16-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "",
+   "head": "8695245484c6520319bf0694491c223954b60bee",
+   "size_mb": 93.0,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [
+    "p01381"
+   ],
+   "original": "digdat0/nxcaa2014",
+   "archive": "switch-ports-daily/digdat0--nxcaa2014",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v1.0.0",
+   "head": "e8c5e89fdefe50f026d17f95fa0f0f279b08fdba",
+   "size_mb": 151.0,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [
+    "p01382"
+   ],
+   "original": "NeverStock/nfs4-recomp",
+   "archive": "switch-ports-daily/NeverStock--nfs4-recomp",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v0.2.2",
+   "head": "9732b6e0fd15ce762459fddd04e8c871a588b966",
+   "size_mb": 23.8,
    "mirror_created": "2026-12-31"
   },
   {
@@ -17546,11 +17611,11 @@
    ],
    "original": "ip-xc/razor-nx",
    "archive": "switch-ports-daily/ip-xc--razor-nx",
-   "status": "Pending fill",
-   "note": "Mirror created, fill in progress",
+   "status": "Archived",
+   "note": "",
    "latest_release_kept": "v0.1",
-   "head": "",
-   "size_mb": 0.0,
+   "head": "6810a27dad3214af0089102c190a51594a2911fe",
+   "size_mb": 15.1,
    "mirror_created": "2026-12-31"
   },
   {
@@ -17563,7 +17628,20 @@
    "note": "",
    "latest_release_kept": "ports-56",
    "head": "f4d130a60eba9a5540181df7ae762b287a74d6b5",
-   "size_mb": 0.0,
+   "size_mb": 13.7,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [
+    "p01385"
+   ],
+   "original": "samuelcaldas/sims2-switch-recomp",
+   "archive": "switch-ports-daily/samuelcaldas--sims2-switch-recomp",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "",
+   "head": "52949448fa99e6f7fe77c941f4e88445158846a8",
+   "size_mb": 22.2,
    "mirror_created": "2026-12-31"
   },
   {
@@ -17589,7 +17667,7 @@
    "note": "",
    "latest_release_kept": "port-v4.0.0",
    "head": "165bf563bac0eed5e3063e02736194bc20bf1eb8",
-   "size_mb": 0.0,
+   "size_mb": 6.2,
    "mirror_created": "2026-12-31"
   },
   {
@@ -17607,6 +17685,19 @@
   },
   {
    "pids": [
+    "p01389"
+   ],
+   "original": "boraeskicioglu/sonic-free-riders-nx",
+   "archive": "switch-ports-daily/boraeskicioglu--sonic-free-riders-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v1.0.0",
+   "head": "d1b0391e6c9fe5ab908df03fd1129e9493818af6",
+   "size_mb": 92.5,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [
     "p01390"
    ],
    "original": "guivillar/uncharted-golden-abyss-nx",
@@ -17616,6 +17707,19 @@
    "latest_release_kept": "v0.13.0",
    "head": "173b52f182016403767e3dd98a5b8dfb758a066f",
    "size_mb": 0.1,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [
+    "p01391"
+   ],
+   "original": "Wivi2013/midway-nx",
+   "archive": "switch-ports-daily/Wivi2013--midway-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "1.0.1",
+   "head": "1d0563d80bb1e5898f18b3c4218785db9050fb18",
+   "size_mb": 36.6,
    "mirror_created": "2026-12-31"
   },
   {
@@ -17641,7 +17745,20 @@
    "note": "",
    "latest_release_kept": "v2.0.0",
    "head": "a17b243c9acaa9699ca11ebe38f40fe3c4f79323",
-   "size_mb": 0.0,
+   "size_mb": 7.5,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [
+    "p01394"
+   ],
+   "original": "makaka393/watchdogs-nx",
+   "archive": "switch-ports-daily/makaka393--watchdogs-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v1.2.0",
+   "head": "c001b3c3ff49809b8128565312c6ce114ab8fb06",
+   "size_mb": 93.0,
    "mirror_created": "2026-12-31"
   },
   {
@@ -18001,6 +18118,50 @@
    "head": "4c660a89be44afd83a96688dad50a6fb50bc0e18",
    "size_mb": 0.1,
    "mirror_created": "2026-12-28"
+  },
+  {
+   "pids": [],
+   "original": "StarkillerVv/falloutnvve-nro",
+   "archive": "switch-ports-daily/StarkillerVv--falloutnvve-nro",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v1.0",
+   "head": "1856f5c7ecf5cdf556ff4fb5096fa5b2d175912c",
+   "size_mb": 0.0,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [],
+   "original": "StarkillerVv/PortArchiveNX",
+   "archive": "switch-ports-daily/StarkillerVv--PortArchiveNX",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "",
+   "head": "dcf079e768909819d244986808cce5c2f409f21f",
+   "size_mb": 0.0,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [],
+   "original": "StarkillerVv/PortHubNX",
+   "archive": "switch-ports-daily/StarkillerVv--PortHubNX",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v0.7.1",
+   "head": "6e528ec8a9f348e1f5304d41124c8d763760991d",
+   "size_mb": 0.0,
+   "mirror_created": "2026-12-31"
+  },
+  {
+   "pids": [],
+   "original": "StarkillerVv/porthubnx-data",
+   "archive": "switch-ports-daily/StarkillerVv--porthubnx-data",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "",
+   "head": "81f656b1298d134aef14950c79c2e161716b69e7",
+   "size_mb": 0.0,
+   "mirror_created": "2026-12-31"
   },
   {
    "pids": [],
