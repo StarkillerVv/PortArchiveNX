@@ -1,6 +1,6 @@
 # The archive, full list
 
-Every repository the PortArchiveNX preservation archive holds, as of December 31, 2026. 1401 private mirror repos under the [switch-ports-daily](https://github.com/switch-ports-daily) archive account, 57.0 GB in total. Full history in each mirror, latest release only.
+Every repository the PortArchiveNX preservation archive holds, as of January 1, 2027. 1423 private mirror repos under the [switch-ports-daily](https://github.com/switch-ports-daily) archive account, 58.7 GB in total. Full history in each mirror, latest release only.
 
 PID is the port's permanent ID in the Switch Ports Daily catalogue registry (port-ids.json), the same ID the catalogue uses. A mirror with several PIDs serves several catalogue entries. A blank PID means the mirror has no registry entry of its own, file archives and the catalogue's own self-mirror are in that case.
 
@@ -70,6 +70,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | m00081 | [JediSolar1/elsa-modloader](https://github.com/JediSolar1/elsa-modloader) | switch-ports-daily/JediSolar1--elsa-modloader | Archived |  |
 | m00083 | [lsmsmx/MikuMikuSwitchPlugin](https://github.com/lsmsmx/MikuMikuSwitchPlugin) | switch-ports-daily/lsmsmx--MikuMikuSwitchPlugin | Archived | ft_ui |
 | m00085 | [rsc-pl/Tokimeki-Memorial-Human-Overhaul](https://github.com/rsc-pl/Tokimeki-Memorial-Human-Overhaul) | switch-ports-daily/rsc-pl--Tokimeki-Memorial-Human-Overhaul | Archived | v0.6.0 |
+| m00086 | [theoui2/Simple-Trainer-BL2-SWITCH](https://github.com/theoui2/Simple-Trainer-BL2-SWITCH) | switch-ports-daily/theoui2--Simple-Trainer-BL2-SWITCH | Archived | v0.1 |
 | p00001 | [daitama/re_tasm-nx](https://github.com/daitama/re_tasm-nx) | switch-ports-daily/daitama--re_tasm-nx | Archived | v1.1.0 |
 | p00002 | [kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch) | switch-ports-daily/kabba536--The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch | Archived | v0.1.0 |
 | p00003 | [slicey64/rehatched-nx](https://github.com/slicey64/rehatched-nx) | switch-ports-daily/slicey64--rehatched-nx | Archived | release |
@@ -560,7 +561,6 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | p00503 | [brendongl/supermariowar-nx](https://github.com/brendongl/supermariowar-nx) | switch-ports-daily/brendongl--supermariowar-nx | Archived | v1.1.0-test1 |
 | p00504 | [p-sam/supermariowar-nx](https://github.com/p-sam/supermariowar-nx) | switch-ports-daily/p-sam--supermariowar-nx | Archived | 2.0.0-nx2 |
 | p00506 | [delsonazevedo/Super-Mario-World-Remastered-Plus-Switch](https://github.com/delsonazevedo/Super-Mario-World-Remastered-Plus-Switch) | switch-ports-daily/delsonazevedo--Super-Mario-World-Remastered-Plus-Switch | Archived | 1.0.2 |
-| p00507 | [Wiredlainn-afk/wide-snes-NX](https://github.com/Wiredlainn-afk/wide-snes-NX) | switch-ports-daily/Wiredlainn-afk--wide-snes-NX | Archived | 0.1.0 |
 | p00508 | [snesrev/sm](https://github.com/snesrev/sm) | switch-ports-daily/snesrev--sm | Archived |  |
 | p00509 | [JhondyDario/greeny-ports](https://github.com/JhondyDario/greeny-ports) | switch-ports-daily/JhondyDario--greeny-ports | Archived | v1.2 |
 | p00510 | [KawaiiBunga/BattleShipNX](https://github.com/KawaiiBunga/BattleShipNX) | switch-ports-daily/KawaiiBunga--BattleShipNX | Archived | v1.6.0 |
@@ -604,7 +604,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | p00552 | [mariob0y/gta3-nx](https://github.com/mariob0y/gta3-nx) | switch-ports-daily/mariob0y--gta3-nx | Archived | 1.0.4 |
 | p00554 | [aarvsn/gta3-nx](https://github.com/aarvsn/gta3-nx) | switch-ports-daily/aarvsn--gta3-nx | Archived | v1.0.0 |
 | p00555 | [LoLrD/gtav-nx](https://github.com/LoLrD/gtav-nx) | switch-ports-daily/LoLrD--gtav-nx | Archived |  |
-| p00557 | [JoaoDavi-201000/lossantos-nx](https://github.com/JoaoDavi-201000/lossantos-nx) | switch-ports-daily/JoaoDavi-201000--lossantos-nx | Archived | v2.0.0 |
+| p00557 | [JoaoDavi-201000/lossantos-nx](https://github.com/JoaoDavi-201000/lossantos-nx) | switch-ports-daily/JoaoDavi-201000--lossantos-nx | Pending fill | v2.0.0 |
 | p00558 | [imnotsharingmyname/GTAVSWITCH360](https://github.com/imnotsharingmyname/GTAVSWITCH360) | switch-ports-daily/imnotsharingmyname--GTAVSWITCH360 | Archived |  |
 | p00559 | [kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch](https://github.com/kabba536/Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch) | switch-ports-daily/kabba536--Grand-Theft-Auto-IV-Episodes-From-Liberty-City-Native-Port-Nintendo-Switch | Archived |  |
 | p00560 | [Holymagi/CarlNX](https://github.com/Holymagi/CarlNX) | switch-ports-daily/Holymagi--CarlNX | Archived | v0.5.0-beta |
@@ -1371,10 +1371,30 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | p01395 | [VadimVF2312/watch-dogs-2-nx](https://github.com/VadimVF2312/watch-dogs-2-nx) | switch-ports-daily/VadimVF2312--watch-dogs-2-nx | Archived |  |
 | p01396 | [dxmxlxtxxn/undress-tournament-switch](https://github.com/dxmxlxtxxn/undress-tournament-switch) | switch-ports-daily/dxmxlxtxxn--undress-tournament-switch | Archived |  |
 | p01397 | [BanhMi93P/hyper-front-nx](https://github.com/BanhMi93P/hyper-front-nx) | switch-ports-daily/BanhMi93P--hyper-front-nx | Archived | v1.0 |
+| p01398 | [Bonanno1234/DBME2008-NX](https://github.com/Bonanno1234/DBME2008-NX) | switch-ports-daily/Bonanno1234--DBME2008-NX | Archived | v1.4.6 |
+| p01399 | [Boss-Shifu/jeiloReachNX](https://github.com/Boss-Shifu/jeiloReachNX) | switch-ports-daily/Boss-Shifu--jeiloReachNX | Archived |  |
+| p01400 | [Chazq2023/ME1-NX](https://github.com/Chazq2023/ME1-NX) | switch-ports-daily/Chazq2023--ME1-NX | Archived | v0.1.2 |
+| p01401 | [Thorhax/KI-Ultimate-NX](https://github.com/Thorhax/KI-Ultimate-NX) | switch-ports-daily/Thorhax--KI-Ultimate-NX | Archived |  |
+| p01402 | [djaysan/blue-grubtub](https://github.com/djaysan/blue-grubtub) | switch-ports-daily/djaysan--blue-grubtub | Archived | v0.4.0 |
+| p01403, p01404 | [ArcaneTech55/MotionIsland-NX](https://github.com/ArcaneTech55/MotionIsland-NX) | switch-ports-daily/ArcaneTech55--MotionIsland-NX | Archived | v3.0.1 |
+| p01405 | [Holymagi/LibertyNX](https://github.com/Holymagi/LibertyNX) | switch-ports-daily/Holymagi--LibertyNX | Archived | v0.1.0 |
+| p01406 | [djaysan/midge-mallet](https://github.com/djaysan/midge-mallet) | switch-ports-daily/djaysan--midge-mallet | Archived | v0.2.3 |
+| p01407 | [iqbalriz/ac1-nx](https://github.com/iqbalriz/ac1-nx) | switch-ports-daily/iqbalriz--ac1-nx | Archived | v1.0.0 |
+| p01408 | [dxmxlxtxxn/euryales-gambit-switch](https://github.com/dxmxlxtxxn/euryales-gambit-switch) | switch-ports-daily/dxmxlxtxxn--euryales-gambit-switch | Archived |  |
+| p01409 | [etonedemid/rimworld-nx](https://github.com/etonedemid/rimworld-nx) | switch-ports-daily/etonedemid--rimworld-nx | Archived | v0.1.1 |
+| p01410 | [dofumo/steins-gate-nx](https://github.com/dofumo/steins-gate-nx) | switch-ports-daily/dofumo--steins-gate-nx | Archived | stable |
+| p01412 | [erpkar2k/thug1nx](https://github.com/erpkar2k/thug1nx) | switch-ports-daily/erpkar2k--thug1nx | Archived | v1.0 |
+| p01413 | [jcdark/Saint-Seiya-PS3Recomp-BLUS31004](https://github.com/jcdark/Saint-Seiya-PS3Recomp-BLUS31004) | switch-ports-daily/jcdark--Saint-Seiya-PS3Recomp-BLUS31004 | Archived |  |
+| p01414 | [760194962/EnvironmentalStationAlpha-NX](https://github.com/760194962/EnvironmentalStationAlpha-NX) | switch-ports-daily/760194962--EnvironmentalStationAlpha-NX | Archived | 1.C3 |
+| p01419 | [Horraizer/tf6_switch](https://github.com/Horraizer/tf6_switch) | switch-ports-daily/Horraizer--tf6_switch | Archived | v0.8.0 |
+| p01420 | [nx-mod/halo3-nx](https://github.com/nx-mod/halo3-nx) | switch-ports-daily/nx-mod--halo3-nx | Archived | v1.0.3 |
+| p01422 | [taisei-project/taisei](https://github.com/taisei-project/taisei) | switch-ports-daily/taisei-project--taisei | Pending fill | v1.4.6 |
+| p01423 | [aniikiki/ng2recomp-nx](https://github.com/aniikiki/ng2recomp-nx) | switch-ports-daily/aniikiki--ng2recomp-nx | Archived | v0.1.230 |
+| p01424 | [1timewire1/CircleShootApp](https://github.com/1timewire1/CircleShootApp) | switch-ports-daily/1timewire1--CircleShootApp | Archived |  |
 |  | [alexyt2021es/Budokai-NX](https://github.com/alexyt2021es/Budokai-NX) | switch-ports-daily/alexyt2021es--Budokai-NX | Archived |  |
 |  | [capsterx/Vanilla-Conquer](https://github.com/capsterx/Vanilla-Conquer) | switch-ports-daily/capsterx--Vanilla-Conquer | Archived |  |
 |  | [clearmoon247/Kyujo](https://github.com/clearmoon247/Kyujo) | switch-ports-daily/clearmoon247--Kyujo | Archived | 0.1.0 |
-|  | [deathkiller/jazz2-native](https://github.com/deathkiller/jazz2-native) | switch-ports-daily/deathkiller--jazz2-native | Archived |  |
+|  | [deathkiller/jazz2-native](https://github.com/deathkiller/jazz2-native) | switch-ports-daily/deathkiller--jazz2-native | Pending fill |  |
 |  | [Eladerino/phantom-hourglass-recomp-nx](https://github.com/Eladerino/phantom-hourglass-recomp-nx) | switch-ports-daily/Eladerino--phantom-hourglass-recomp-nx | Archived | v0.2.0 |
 |  | [Eladerino/usm_switch](https://github.com/Eladerino/usm_switch) | switch-ports-daily/Eladerino--usm_switch | Archived |  |
 |  | [faithvoid/cenanx-switch](https://github.com/faithvoid/cenanx-switch) | switch-ports-daily/faithvoid--cenanx-switch | File archive |  |
@@ -1405,5 +1425,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 |  | [StarkillerVv/PortHubNX](https://github.com/StarkillerVv/PortHubNX) | switch-ports-daily/StarkillerVv--PortHubNX | Archived | v0.7.1 |
 |  | [StarkillerVv/porthubnx-data](https://github.com/StarkillerVv/porthubnx-data) | switch-ports-daily/StarkillerVv--porthubnx-data | Archived |  |
 |  | [StarkillerVv/switch-ports-daily](https://github.com/StarkillerVv/switch-ports-daily) | switch-ports-daily/StarkillerVv--switch-ports-daily | Archived |  |
+|  | [SwitchGDX/pixelwheels-switchgdx](https://github.com/SwitchGDX/pixelwheels-switchgdx) | switch-ports-daily/SwitchGDX--pixelwheels-switchgdx | Archived | v0.22.0 |
 |  | [toniisound/oracles-nx](https://github.com/toniisound/oracles-nx) | switch-ports-daily/toniisound--oracles-nx | Archived | 1.0 |
 |  | [whylurking/IsaacRecomp](https://github.com/whylurking/IsaacRecomp) | switch-ports-daily/whylurking--IsaacRecomp | Archived | v1.8.0 |
+|  | [Wiredlainn-afk/wide-snes-NX](https://github.com/Wiredlainn-afk/wide-snes-NX) | switch-ports-daily/Wiredlainn-afk--wide-snes-NX | Archived | 0.1.0 |
