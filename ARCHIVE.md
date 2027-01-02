@@ -1,6 +1,6 @@
 # The archive, full list
 
-Every repository the PortArchiveNX preservation archive holds, as of January 1, 2027. 1423 private mirror repos under the [switch-ports-daily](https://github.com/switch-ports-daily) archive account, 58.7 GB in total. Full history in each mirror, latest release only.
+Every repository the PortArchiveNX preservation archive holds, as of January 2, 2027. 1427 private mirror repos under the [switch-ports-daily](https://github.com/switch-ports-daily) archive account, 58.9 GB in total. Full history in each mirror, latest release only.
 
 PID is the port's permanent ID in the Switch Ports Daily catalogue registry (port-ids.json), the same ID the catalogue uses. A mirror with several PIDs serves several catalogue entries. A blank PID means the mirror has no registry entry of its own, file archives and the catalogue's own self-mirror are in that case.
 
@@ -71,6 +71,8 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | m00083 | [lsmsmx/MikuMikuSwitchPlugin](https://github.com/lsmsmx/MikuMikuSwitchPlugin) | switch-ports-daily/lsmsmx--MikuMikuSwitchPlugin | Archived | ft_ui |
 | m00085 | [rsc-pl/Tokimeki-Memorial-Human-Overhaul](https://github.com/rsc-pl/Tokimeki-Memorial-Human-Overhaul) | switch-ports-daily/rsc-pl--Tokimeki-Memorial-Human-Overhaul | Archived | v0.6.0 |
 | m00086 | [theoui2/Simple-Trainer-BL2-SWITCH](https://github.com/theoui2/Simple-Trainer-BL2-SWITCH) | switch-ports-daily/theoui2--Simple-Trainer-BL2-SWITCH | Archived | v0.1 |
+| m00087 | [rashevskyv/MetroidPrimeRemastered-Ukrainian-translation](https://github.com/rashevskyv/MetroidPrimeRemastered-Ukrainian-translation) | switch-ports-daily/rashevskyv--MetroidPrimeRemastered-Ukrainian-translation | Archived | v1 |
+| m00088 | [rashevskyv/BioShockRemastered-Ukrainian-translation](https://github.com/rashevskyv/BioShockRemastered-Ukrainian-translation) | switch-ports-daily/rashevskyv--BioShockRemastered-Ukrainian-translation | Pending fill | v2 |
 | p00001 | [daitama/re_tasm-nx](https://github.com/daitama/re_tasm-nx) | switch-ports-daily/daitama--re_tasm-nx | Archived | v1.1.0 |
 | p00002 | [kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch](https://github.com/kabba536/The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch) | switch-ports-daily/kabba536--The-Amazing-Spider-Man-Native-Port-for-Nintendo-Switch | Archived | v0.1.0 |
 | p00003 | [slicey64/rehatched-nx](https://github.com/slicey64/rehatched-nx) | switch-ports-daily/slicey64--rehatched-nx | Archived | release |
@@ -250,6 +252,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | p00183 | [Bizzerowasnotavailable/cars2-nx](https://github.com/Bizzerowasnotavailable/cars2-nx) | switch-ports-daily/Bizzerowasnotavailable--cars2-nx | Archived |  |
 | p00184 | [aks796/dcr_sea_nx](https://github.com/aks796/dcr_sea_nx) | switch-ports-daily/aks796--dcr_sea_nx | Archived | 1.0.2 |
 | p00185 | [cznn999/pure-nx](https://github.com/cznn999/pure-nx) | switch-ports-daily/cznn999--pure-nx | Archived | v0.25 |
+| p00186 | [digdat0/RogueLeaderNX](https://github.com/digdat0/RogueLeaderNX) | switch-ports-daily/digdat0--RogueLeaderNX | Archived | v1.0.6 |
 | p00187 | [thcolin/rebelstrike-nx](https://github.com/thcolin/rebelstrike-nx) | switch-ports-daily/thcolin--rebelstrike-nx | Archived |  |
 | p00188 | [FurryLilManChild/rs64-nx](https://github.com/FurryLilManChild/rs64-nx) | switch-ports-daily/FurryLilManChild--rs64-nx | Archived | rs64-nx_1.0.1 |
 | p00189 | [hardran3/roguesquadronNX](https://github.com/hardran3/roguesquadronNX) | switch-ports-daily/hardran3--roguesquadronNX | Archived |  |
@@ -1391,6 +1394,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | p01422 | [taisei-project/taisei](https://github.com/taisei-project/taisei) | switch-ports-daily/taisei-project--taisei | Pending fill | v1.4.6 |
 | p01423 | [aniikiki/ng2recomp-nx](https://github.com/aniikiki/ng2recomp-nx) | switch-ports-daily/aniikiki--ng2recomp-nx | Archived | v0.1.230 |
 | p01424 | [1timewire1/CircleShootApp](https://github.com/1timewire1/CircleShootApp) | switch-ports-daily/1timewire1--CircleShootApp | Archived |  |
+| p01425 | [BanhMi93P/honkai-impact-3rd-nx](https://github.com/BanhMi93P/honkai-impact-3rd-nx) | switch-ports-daily/BanhMi93P--honkai-impact-3rd-nx | Archived | v1.0 |
 |  | [alexyt2021es/Budokai-NX](https://github.com/alexyt2021es/Budokai-NX) | switch-ports-daily/alexyt2021es--Budokai-NX | Archived |  |
 |  | [capsterx/Vanilla-Conquer](https://github.com/capsterx/Vanilla-Conquer) | switch-ports-daily/capsterx--Vanilla-Conquer | Archived |  |
 |  | [clearmoon247/Kyujo](https://github.com/clearmoon247/Kyujo) | switch-ports-daily/clearmoon247--Kyujo | Archived | 0.1.0 |
