@@ -1,6 +1,6 @@
 # The archive, full list
 
-Every repository the PortArchiveNX preservation archive holds, as of January 2, 2027. 1427 private mirror repos under the [switch-ports-daily](https://github.com/switch-ports-daily) archive account, 58.9 GB in total. Full history in each mirror, latest release only.
+Every repository the PortArchiveNX preservation archive holds, as of January 2, 2027. 1439 private mirror repos under the [switch-ports-daily](https://github.com/switch-ports-daily) archive account, 59.3 GB in total. Full history in each mirror, latest release only.
 
 PID is the port's permanent ID in the Switch Ports Daily catalogue registry (port-ids.json), the same ID the catalogue uses. A mirror with several PIDs serves several catalogue entries. A blank PID means the mirror has no registry entry of its own, file archives and the catalogue's own self-mirror are in that case.
 
@@ -365,7 +365,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | p00299 | [jetstrike94/clos2-nx](https://github.com/jetstrike94/clos2-nx) | switch-ports-daily/jetstrike94--clos2-nx | Archived | v1.01 |
 | p00300 | [FurryLilManChild/rondo-nx](https://github.com/FurryLilManChild/rondo-nx) | switch-ports-daily/FurryLilManChild--rondo-nx | Archived | Rondo-nx-1.2.1 |
 | p00301 | [NaGaa95/sotn_nx](https://github.com/NaGaa95/sotn_nx) | switch-ports-daily/NaGaa95--sotn_nx | Archived | 1.0.4 |
-| p00302 | [rashevskyv/sotn-decomp](https://github.com/rashevskyv/sotn-decomp) | switch-ports-daily/rashevskyv--sotn-decomp | Archived | v0.8.265 |
+| p00302 | [rashevskyv/sotn-reborn](https://github.com/rashevskyv/sotn-reborn) | switch-ports-daily/rashevskyv--sotn-reborn | Archived | v0.8.346 |
 | p00303 | [Surmavanick/castlevania-nx](https://github.com/Surmavanick/castlevania-nx) | switch-ports-daily/Surmavanick--castlevania-nx | Archived | castlevania-nx-v1.0.0 |
 | p00304 | [sodasoba1/castlevania-rebirth-recomp-switch](https://github.com/sodasoba1/castlevania-rebirth-recomp-switch) | switch-ports-daily/sodasoba1--castlevania-rebirth-recomp-switch | Archived | v0.2.0 |
 | p00305 | [sodasoba1/contra-rebirth-recomp-switch](https://github.com/sodasoba1/contra-rebirth-recomp-switch) | switch-ports-daily/sodasoba1--contra-rebirth-recomp-switch | Archived | v0.2.0 |
@@ -1391,10 +1391,22 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 | p01414 | [760194962/EnvironmentalStationAlpha-NX](https://github.com/760194962/EnvironmentalStationAlpha-NX) | switch-ports-daily/760194962--EnvironmentalStationAlpha-NX | Archived | 1.C3 |
 | p01419 | [Horraizer/tf6_switch](https://github.com/Horraizer/tf6_switch) | switch-ports-daily/Horraizer--tf6_switch | Archived | v0.8.0 |
 | p01420 | [nx-mod/halo3-nx](https://github.com/nx-mod/halo3-nx) | switch-ports-daily/nx-mod--halo3-nx | Archived | v1.0.3 |
+| p01421 | [SwitchGDX/pixelwheels-switchgdx](https://github.com/SwitchGDX/pixelwheels-switchgdx) | switch-ports-daily/SwitchGDX--pixelwheels-switchgdx | Archived | v0.22.0 |
 | p01422 | [taisei-project/taisei](https://github.com/taisei-project/taisei) | switch-ports-daily/taisei-project--taisei | Pending fill | v1.4.6 |
 | p01423 | [aniikiki/ng2recomp-nx](https://github.com/aniikiki/ng2recomp-nx) | switch-ports-daily/aniikiki--ng2recomp-nx | Archived | v0.1.230 |
 | p01424 | [1timewire1/CircleShootApp](https://github.com/1timewire1/CircleShootApp) | switch-ports-daily/1timewire1--CircleShootApp | Archived |  |
 | p01425 | [BanhMi93P/honkai-impact-3rd-nx](https://github.com/BanhMi93P/honkai-impact-3rd-nx) | switch-ports-daily/BanhMi93P--honkai-impact-3rd-nx | Archived | v1.0 |
+| p01427 | [Orpheus-byte/prsl-nx](https://github.com/Orpheus-byte/prsl-nx) | switch-ports-daily/Orpheus-byte--prsl-nx | Archived | v1.0.0 |
+| p01428 | [Chazq2023/ME2-NX](https://github.com/Chazq2023/ME2-NX) | switch-ports-daily/Chazq2023--ME2-NX | Archived | v0.1.0 |
+| p01429 | [r4lix/sh2-nx](https://github.com/r4lix/sh2-nx) | switch-ports-daily/r4lix--sh2-nx | Archived |  |
+| p01430 | [jcdark/Tatsunoko-vs-Capcom-WiiRecomp-STKE08](https://github.com/jcdark/Tatsunoko-vs-Capcom-WiiRecomp-STKE08) | switch-ports-daily/jcdark--Tatsunoko-vs-Capcom-WiiRecomp-STKE08 | Archived | v1.0.0 |
+| p01431 | [bgabrielescobar/ltk2-nx](https://github.com/bgabrielescobar/ltk2-nx) | switch-ports-daily/bgabrielescobar--ltk2-nx | Archived | v0.8.45 |
+| p01432, p01433, p01434 | [belacmu/mario-party-trinity-nx](https://github.com/belacmu/mario-party-trinity-nx) | switch-ports-daily/belacmu--mario-party-trinity-nx | Archived | v0.2.42 |
+| p01435 | [seaman-271/GTAIV-NX](https://github.com/seaman-271/GTAIV-NX) | switch-ports-daily/seaman-271--GTAIV-NX | Archived |  |
+| p01436 | [lemasterxar5/sonic_readvance](https://github.com/lemasterxar5/sonic_readvance) | switch-ports-daily/lemasterxar5--sonic_readvance | Archived | 1.0.0 |
+| p01437 | [ip-xc/megabonk-nx](https://github.com/ip-xc/megabonk-nx) | switch-ports-daily/ip-xc--megabonk-nx | Archived |  |
+| p01438 | [saekaze/th13-switch](https://github.com/saekaze/th13-switch) | switch-ports-daily/saekaze--th13-switch | Archived | v1.00c-r1 |
+| p01439 | [760194962/saorin-decomp](https://github.com/760194962/saorin-decomp) | switch-ports-daily/760194962--saorin-decomp | Archived |  |
 |  | [alexyt2021es/Budokai-NX](https://github.com/alexyt2021es/Budokai-NX) | switch-ports-daily/alexyt2021es--Budokai-NX | Archived |  |
 |  | [capsterx/Vanilla-Conquer](https://github.com/capsterx/Vanilla-Conquer) | switch-ports-daily/capsterx--Vanilla-Conquer | Archived |  |
 |  | [clearmoon247/Kyujo](https://github.com/clearmoon247/Kyujo) | switch-ports-daily/clearmoon247--Kyujo | Archived | 0.1.0 |
@@ -1413,6 +1425,7 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 |  | [legofan623/xash3d-switch](https://github.com/legofan623/xash3d-switch) | switch-ports-daily/legofan623--xash3d-switch | Archived |  |
 |  | [makp0/switch-botbase-mcp](https://github.com/makp0/switch-botbase-mcp) | switch-ports-daily/makp0--switch-botbase-mcp | Archived |  |
 |  | [Markus95/resurgent-switch](https://github.com/Markus95/resurgent-switch) | switch-ports-daily/Markus95--resurgent-switch | File archive |  |
+|  | [rashevskyv/sotn-decomp](https://github.com/rashevskyv/sotn-decomp) | switch-ports-daily/rashevskyv--sotn-decomp | Archived | v0.8.265 |
 |  | [rohit-n/eldritch-switch](https://github.com/rohit-n/eldritch-switch) | switch-ports-daily/rohit-n--eldritch-switch | File archive |  |
 |  | [saekaze/th07-switch](https://github.com/saekaze/th07-switch) | switch-ports-daily/saekaze--th07-switch | Archived | v1.00b-r5 |
 |  | [saekaze/th075-switch](https://github.com/saekaze/th075-switch) | switch-ports-daily/saekaze--th075-switch | Archived | v1.11-r1 |
@@ -1429,7 +1442,6 @@ PID is the port's permanent ID in the Switch Ports Daily catalogue registry (por
 |  | [StarkillerVv/PortHubNX](https://github.com/StarkillerVv/PortHubNX) | switch-ports-daily/StarkillerVv--PortHubNX | Archived | v0.7.1 |
 |  | [StarkillerVv/porthubnx-data](https://github.com/StarkillerVv/porthubnx-data) | switch-ports-daily/StarkillerVv--porthubnx-data | Archived |  |
 |  | [StarkillerVv/switch-ports-daily](https://github.com/StarkillerVv/switch-ports-daily) | switch-ports-daily/StarkillerVv--switch-ports-daily | Archived |  |
-|  | [SwitchGDX/pixelwheels-switchgdx](https://github.com/SwitchGDX/pixelwheels-switchgdx) | switch-ports-daily/SwitchGDX--pixelwheels-switchgdx | Archived | v0.22.0 |
 |  | [toniisound/oracles-nx](https://github.com/toniisound/oracles-nx) | switch-ports-daily/toniisound--oracles-nx | Archived | 1.0 |
 |  | [whylurking/IsaacRecomp](https://github.com/whylurking/IsaacRecomp) | switch-ports-daily/whylurking--IsaacRecomp | Archived | v1.8.0 |
 |  | [Wiredlainn-afk/wide-snes-NX](https://github.com/Wiredlainn-afk/wide-snes-NX) | switch-ports-daily/Wiredlainn-afk--wide-snes-NX | Archived | 0.1.0 |

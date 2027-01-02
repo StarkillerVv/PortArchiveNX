@@ -1,15 +1,15 @@
 {
  "generated": "January 2, 2027",
  "archive_account": "switch-ports-daily",
- "total_repos": 1427,
- "total_size_gb": 58.9,
+ "total_repos": 1439,
+ "total_size_gb": 59.3,
  "counts": {
-  "Archived": 1407,
+  "Archived": 1419,
   "Parked": 7,
   "Pending fill": 5,
   "File archive": 8
  },
- "repos_with_catalogue_pid": 1389,
+ "repos_with_catalogue_pid": 1401,
  "repos": [
   {
    "pids": [
@@ -124,8 +124,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v1.0.4",
-   "head": "896f44215fc524a08ceb9a6fec68efd95d111c7b",
-   "size_mb": 2.7,
+   "head": "a4bce5c510d6188d0c093f60713ef190958608b5",
+   "size_mb": 3.1,
    "mirror_created": "2026-12-28"
   },
   {
@@ -426,7 +426,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v1.0.1",
-   "head": "6d0fc5eeb240f735ac2958c81a17efbee7191673",
+   "head": "1136c4b393933333cef1c43cc99788c7dc38ae91",
    "size_mb": 55.5,
    "mirror_created": "2026-12-25"
   },
@@ -2221,8 +2221,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "mod-battle-voices-originals-ai-1.1.0",
-   "head": "52e50e882be3c5774187c1684a331fcc43d4eb02",
-   "size_mb": 266.1,
+   "head": "3de48f4ed67859919b1bba33132ab6c907404cdc",
+   "size_mb": 266.5,
    "mirror_created": "2026-12-26"
   },
   {
@@ -2534,7 +2534,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "27eb068436bf0698717ea5f44444fd9f825df086",
+   "head": "c990885a7ad99ccebaf89301472813f0da16526b",
    "size_mb": 4.0,
    "mirror_created": "2026-12-23"
   },
@@ -2886,7 +2886,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "ec696643887d3c18d8e64c77d7733eb1cc249eb3",
+   "head": "e4a3ac5e9087e2703b78de726dd4c7a9e258a61f",
    "size_mb": 1.2,
    "mirror_created": "2026-12-21"
   },
@@ -3081,8 +3081,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "0709533d519b4a9a18c719df85f4728edc2e3727",
-   "size_mb": 86.9,
+   "head": "c237bf63b479d2b866cbcac802fbb548b052af42",
+   "size_mb": 92.0,
    "mirror_created": "2026-12-25"
   },
   {
@@ -3225,7 +3225,7 @@
    "note": "",
    "latest_release_kept": "v1.0.6",
    "head": "c4972b32d992bd5fa67f10cc32a55d69478fdee6",
-   "size_mb": 0.0,
+   "size_mb": 31.3,
    "mirror_created": "2027-01-02"
   },
   {
@@ -4691,14 +4691,14 @@
    "pids": [
     "p00302"
    ],
-   "original": "rashevskyv/sotn-decomp",
-   "archive": "switch-ports-daily/rashevskyv--sotn-decomp",
+   "original": "rashevskyv/sotn-reborn",
+   "archive": "switch-ports-daily/rashevskyv--sotn-reborn",
    "status": "Archived",
    "note": "",
-   "latest_release_kept": "v0.8.265",
-   "head": "c0e912fbeb3a5dd915861a0e471cf6543b22eaee",
-   "size_mb": 201.8,
-   "mirror_created": "2026-12-26"
+   "latest_release_kept": "v0.8.346",
+   "head": "2b161c2221afe4a78200cb38b18fe8a88b6ea98a",
+   "size_mb": 199.8,
+   "mirror_created": "2027-01-02"
   },
   {
    "pids": [
@@ -5385,8 +5385,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v1.0.1",
-   "head": "fabb21598a3e3ca7e7b6967c0e9f1fcc9a6b275c",
-   "size_mb": 16.0,
+   "head": "c28dd67ca26bfd689c387d390c0b6c48110d5296",
+   "size_mb": 16.1,
    "mirror_created": "2026-12-29"
   },
   {
@@ -5827,8 +5827,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "fda9ef724589aefe9517dbdd4cfd89160f40b197",
-   "size_mb": 67.4,
+   "head": "54b4403635cebd5ff63143b5b4318af2662702f2",
+   "size_mb": 95.4,
    "mirror_created": "2026-12-29"
   },
   {
@@ -6228,7 +6228,7 @@
    "original": "JohnUzoka/TriAevum-Switch",
    "archive": "switch-ports-daily/JohnUzoka--TriAevum-Switch",
    "status": "Archived",
-   "note": "",
+   "note": "Copy holds this head, original repo is gone or unreachable",
    "latest_release_kept": "v0.3.4",
    "head": "95f070c720f09783108e378f1502234a90e776b2",
    "size_mb": 219.3,
@@ -6399,8 +6399,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "b67c8d8ca4276a2a470f123cee5f22560523f6c3",
-   "size_mb": 9.0,
+   "head": "2f66a5f45e50b9e5f4d662aa0763a3c72566629e",
+   "size_mb": 9.1,
    "mirror_created": "2026-12-29"
   },
   {
@@ -6531,8 +6531,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.2",
-   "head": "65b19b2ebb39431d9b419f15d862507167a22407",
-   "size_mb": 11.1,
+   "head": "3c6115fe8a0a2c1b86ef169d2580af695128fb09",
+   "size_mb": 11.2,
    "mirror_created": "2026-12-29"
   },
   {
@@ -6661,8 +6661,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.1.0",
-   "head": "69e5fa6ea8b7316c6365672529263012b6dffa1e",
-   "size_mb": 1.7,
+   "head": "2612e1768987ed1bbdb0216159b45acd523bf9f9",
+   "size_mb": 2.0,
    "mirror_created": "2026-12-30"
   },
   {
@@ -6739,8 +6739,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v1.0.0",
-   "head": "4724573d62421fa4f802b9f4b8db42d740e0234b",
-   "size_mb": 11.7,
+   "head": "7eb75b4591a4e0a801cf6afdc2014785e2aa35a9",
+   "size_mb": 11.8,
    "mirror_created": "2026-12-30"
   },
   {
@@ -6828,9 +6828,9 @@
    "original": "UNDERdecoded/Gen2Recomped",
    "archive": "switch-ports-daily/UNDERdecoded--Gen2Recomped",
    "status": "Archived",
-   "note": "Copy holds this head, original repo is gone or unreachable",
+   "note": "",
    "latest_release_kept": "v0.8.72",
-   "head": "ef40232013029c2ff5bfd4d6df64b3845602c7ee",
+   "head": "6f19bb24b3f9a4aa308f1c794035c1ae6d88515d",
    "size_mb": 341.0,
    "mirror_created": "2026-12-26"
   },
@@ -6843,8 +6843,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.2.9",
-   "head": "6d2588ac0513e703c70211a088140ab9ea0cf7ab",
-   "size_mb": 36.6,
+   "head": "139504322f43665f0037379cc9ce5d2bb3ee0c5b",
+   "size_mb": 37.1,
    "mirror_created": "2026-12-24"
   },
   {
@@ -7129,7 +7129,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.8.0",
-   "head": "195878d187a03eaa066693f6a950ad469aaa5c8a",
+   "head": "0deb34197ea0c49b167411c3073eaffa818d21c1",
    "size_mb": 245.5,
    "mirror_created": "2026-12-30"
   },
@@ -7533,8 +7533,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.5.5",
-   "head": "14bebba6cd524969ea5bbc9480f965346507c053",
-   "size_mb": 28.0,
+   "head": "0ebcacc4169d32aa9144e8de928130f661b8eb17",
+   "size_mb": 28.3,
    "mirror_created": "2026-12-24"
   },
   {
@@ -7676,8 +7676,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "9.3.2",
-   "head": "18e6babe5e8b91cdc2e48b46191250a61eff281a",
-   "size_mb": 126.2,
+   "head": "e63d12e2234d6576b29eedaa7520ee30e385ce37",
+   "size_mb": 126.3,
    "mirror_created": "2026-12-25"
   },
   {
@@ -7884,10 +7884,10 @@
    "original": "Holymagi/CarlNX",
    "archive": "switch-ports-daily/Holymagi--CarlNX",
    "status": "Archived",
-   "note": "",
+   "note": "Copy holds this head, original repo is gone or unreachable",
    "latest_release_kept": "v0.5.0-beta",
    "head": "143084dfda8dd118f18c7c518c6e1052603b62af",
-   "size_mb": 69.8,
+   "size_mb": 70.9,
    "mirror_created": "2026-12-25"
   },
   {
@@ -8094,7 +8094,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.2.1",
-   "head": "e743c63038b97ef7604d7fa0953025c6fa807083",
+   "head": "9f95d2c6f23de33f35ad72a6e69fcce36778f858",
    "size_mb": 91.5,
    "mirror_created": "2026-12-29"
   },
@@ -8499,8 +8499,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.6.0",
-   "head": "47a155b9f47603567e0e07cae318c48ccde35154",
-   "size_mb": 45.7,
+   "head": "96d84d046be775f8fecb301c86600ff4ef662959",
+   "size_mb": 46.6,
    "mirror_created": "2026-12-24"
   },
   {
@@ -9227,8 +9227,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "1.0.0",
-   "head": "a116d525cf8b53f12d11dc206ebceb9f9586e6cb",
-   "size_mb": 11.0,
+   "head": "f472d63a8081f45cfbbeac27ccc123f36b7c97ce",
+   "size_mb": 11.2,
    "mirror_created": "2026-12-23"
   },
   {
@@ -10024,8 +10024,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "3ds-v0.6",
-   "head": "3852dfbe656a92e492baf13802b88097b38fc29c",
-   "size_mb": 70.4,
+   "head": "5ab8ff8aefcc1db4d207c9ddae5bac9bb3add14e",
+   "size_mb": 71.1,
    "mirror_created": "2026-12-25"
   },
   {
@@ -10714,8 +10714,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "af141329dc9fecc56da7e7375541a3467f9b4d7f",
-   "size_mb": 92.2,
+   "head": "afee4d0a7bc918ba422c6cb326c34c5ff64429dc",
+   "size_mb": 102.3,
    "mirror_created": "2026-12-25"
   },
   {
@@ -11120,7 +11120,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "d349b40225c19c1b43cfc19d95d3b0b63c002cdc",
+   "head": "8716862106d0114b49443c65fc82a53c9dcdafb6",
    "size_mb": 0.3,
    "mirror_created": "2026-12-21"
   },
@@ -13776,7 +13776,7 @@
    "note": "Copy holds this head, original repo is gone or unreachable",
    "latest_release_kept": "builder",
    "head": "343c14c59bfd652d9a0d49fc0499efff1ad1e707",
-   "size_mb": 2.2,
+   "size_mb": 2.3,
    "mirror_created": "2026-12-22"
   },
   {
@@ -14665,8 +14665,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v1.0.0",
-   "head": "3c9e54cb447e5bae82ba7a9077a6a86d3a5fc5f1",
-   "size_mb": 19.5,
+   "head": "82de72e3fb2d9b1c9fc97725b981c06a0c2abc32",
+   "size_mb": 19.7,
    "mirror_created": "2026-12-24"
   },
   {
@@ -15385,8 +15385,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "c646266d475b47bd7f0b6dd6e7a59fa581d7607d",
-   "size_mb": 166.0,
+   "head": "04e7f057adf6469ef087bafef1dd18158d660a28",
+   "size_mb": 166.8,
    "mirror_created": "2026-12-25"
   },
   {
@@ -16430,7 +16430,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "2ad8765d562e6ed8cce4b031385cc1cfc438375d",
+   "head": "11b373f4564643eb65d2009b578e61e725298e78",
    "size_mb": 57.6,
    "mirror_created": "2026-12-28"
   },
@@ -16521,8 +16521,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "ff26693ed50cc4a23ad59103557c7d42338edf3f",
-   "size_mb": 12.4,
+   "head": "3f81dea9c7c87c01f9955833080caf5a9d6ad95e",
+   "size_mb": 12.9,
    "mirror_created": "2026-12-30"
   },
   {
@@ -16651,8 +16651,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v7.31.1",
-   "head": "5b51ddc3d5a976f95543316f3b1613ee0befb25d",
-   "size_mb": 15.2,
+   "head": "774e813f4b9c010986e4ff75eac0825d439fc9db",
+   "size_mb": 21.6,
    "mirror_created": "2026-12-30"
   },
   {
@@ -17197,7 +17197,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "b7aa2845891cb0bd9815ef917b542aa56e35ac87",
+   "head": "af0cacae764007a4fa8685806d27e14ef82682da",
    "size_mb": 1.4,
    "mirror_created": "2026-12-21"
   },
@@ -17353,8 +17353,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "3b098c554fd19be36c2e97ba659ede8bb87c4e6a",
-   "size_mb": 1.9,
+   "head": "ecf55ae7e6e84d564c10c1b10ce4c7aa9a265a01",
+   "size_mb": 2.0,
    "mirror_created": "2026-12-21"
   },
   {
@@ -17588,7 +17588,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.1",
-   "head": "4e798c611e765353fcba17b1fac9c34c1a362f76",
+   "head": "2985275d6dfb75687ae51eaa2d8004f2f204014f",
    "size_mb": 0.6,
    "mirror_created": "2026-12-30"
   },
@@ -17640,8 +17640,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.2.2",
-   "head": "c2bb52fad4c839b9bee01c2ca47cdd2ed1cde287",
-   "size_mb": 33.0,
+   "head": "6d79bbb512cd06267d0a28750b18768bf925f4d8",
+   "size_mb": 33.6,
    "mirror_created": "2026-12-31"
   },
   {
@@ -17914,8 +17914,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v3.0.1",
-   "head": "bb23161e5f78228e29242778f06dfc05ba830187",
-   "size_mb": 136.1,
+   "head": "1bffd5bcac3fd2813f32018012e9aa3f54abe87a",
+   "size_mb": 126.9,
    "mirror_created": "2027-01-01"
   },
   {
@@ -18018,8 +18018,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "92a3569a77a67842d2e2f71acebc6bedd5c1165f",
-   "size_mb": 18.9,
+   "head": "f9898f31d5048ff68b9884a37231f480bba01c56",
+   "size_mb": 20.1,
    "mirror_created": "2027-01-01"
   },
   {
@@ -18057,8 +18057,21 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v1.0.3",
-   "head": "cbbfc9f216c9ef962ac9aa3b8f7660a7a61d2406",
-   "size_mb": 9.9,
+   "head": "c2c2a6325f8501d49157045f94fb8e3f47d378e2",
+   "size_mb": 10.8,
+   "mirror_created": "2027-01-01"
+  },
+  {
+   "pids": [
+    "p01421"
+   ],
+   "original": "SwitchGDX/pixelwheels-switchgdx",
+   "archive": "switch-ports-daily/SwitchGDX--pixelwheels-switchgdx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v0.22.0",
+   "head": "4491593b1639400c4d4cad14cd0e32aed0819247",
+   "size_mb": 57.9,
    "mirror_created": "2027-01-01"
   },
   {
@@ -18083,7 +18096,7 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v0.1.230",
-   "head": "d1b1002b9c4947aa5daa06e37c731f68263155a6",
+   "head": "79e4d3ca1f9523750922d1572b66d54de1dda3ab",
    "size_mb": 5.5,
    "mirror_created": "2027-01-01"
   },
@@ -18109,9 +18122,154 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "v1.0",
-   "head": "d65a0ebdb685d10d22d304903e34678b0e761f2b",
+   "head": "92854f6619cc3e2f765ff0380f536fc31a55d717",
    "size_mb": 1.8,
    "mirror_created": "2027-01-01"
+  },
+  {
+   "pids": [
+    "p01427"
+   ],
+   "original": "Orpheus-byte/prsl-nx",
+   "archive": "switch-ports-daily/Orpheus-byte--prsl-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v1.0.0",
+   "head": "7976c51912bd53a869da04d121ac54b7418fdb98",
+   "size_mb": 44.7,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01428"
+   ],
+   "original": "Chazq2023/ME2-NX",
+   "archive": "switch-ports-daily/Chazq2023--ME2-NX",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v0.1.0",
+   "head": "0402750879ad8dde1f2f28eefb2e89614ddb9ce7",
+   "size_mb": 9.7,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01429"
+   ],
+   "original": "r4lix/sh2-nx",
+   "archive": "switch-ports-daily/r4lix--sh2-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "",
+   "head": "6a9a2cb011db89824d0212f5a2c0fb24a6b7e129",
+   "size_mb": 1.6,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01430"
+   ],
+   "original": "jcdark/Tatsunoko-vs-Capcom-WiiRecomp-STKE08",
+   "archive": "switch-ports-daily/jcdark--Tatsunoko-vs-Capcom-WiiRecomp-STKE08",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v1.0.0",
+   "head": "5a2b6efeebd4eee5e448d69c6f3a0b18a244780d",
+   "size_mb": 2.3,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01431"
+   ],
+   "original": "bgabrielescobar/ltk2-nx",
+   "archive": "switch-ports-daily/bgabrielescobar--ltk2-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v0.8.45",
+   "head": "3a78ac32056694f21c455fed0abfea3cbfaf25ec",
+   "size_mb": 0.6,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01432",
+    "p01433",
+    "p01434"
+   ],
+   "original": "belacmu/mario-party-trinity-nx",
+   "archive": "switch-ports-daily/belacmu--mario-party-trinity-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v0.2.42",
+   "head": "4374be19cb6b18e6b290e2b013e634dc191e092c",
+   "size_mb": 23.4,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01435"
+   ],
+   "original": "seaman-271/GTAIV-NX",
+   "archive": "switch-ports-daily/seaman-271--GTAIV-NX",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "",
+   "head": "df7f8b876926c515eb24061fd28f28f35d7476f9",
+   "size_mb": 90.0,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01436"
+   ],
+   "original": "lemasterxar5/sonic_readvance",
+   "archive": "switch-ports-daily/lemasterxar5--sonic_readvance",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "1.0.0",
+   "head": "c7094620feca7c2cbdba217a427a37f3c351c2d6",
+   "size_mb": 0.8,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01437"
+   ],
+   "original": "ip-xc/megabonk-nx",
+   "archive": "switch-ports-daily/ip-xc--megabonk-nx",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "",
+   "head": "e42fc8f8232520703e4d229ceb4d534d1e71f234",
+   "size_mb": 0.8,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01438"
+   ],
+   "original": "saekaze/th13-switch",
+   "archive": "switch-ports-daily/saekaze--th13-switch",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v1.00c-r1",
+   "head": "36f25c4655839e38b68b31b6ec6cf65118eaddaf",
+   "size_mb": 1.8,
+   "mirror_created": "2027-01-02"
+  },
+  {
+   "pids": [
+    "p01439"
+   ],
+   "original": "760194962/saorin-decomp",
+   "archive": "switch-ports-daily/760194962--saorin-decomp",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "",
+   "head": "d46ae2edcc8e514e28c456606ee20410e0b61f7d",
+   "size_mb": 1.1,
+   "mirror_created": "2027-01-02"
   },
   {
    "pids": [],
@@ -18154,7 +18312,7 @@
    "note": "Mirror created, fill in progress",
    "latest_release_kept": "",
    "head": "",
-   "size_mb": 103.0,
+   "size_mb": 104.0,
    "mirror_created": "2026-12-25"
   },
   {
@@ -18263,8 +18421,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "ff26693ed50cc4a23ad59103557c7d42338edf3f",
-   "size_mb": 12.5,
+   "head": "3f81dea9c7c87c01f9955833080caf5a9d6ad95e",
+   "size_mb": 13.0,
    "mirror_created": "2026-12-29"
   },
   {
@@ -18310,6 +18468,17 @@
    "head": "",
    "size_mb": 41.2,
    "mirror_created": "2026-12-28"
+  },
+  {
+   "pids": [],
+   "original": "rashevskyv/sotn-decomp",
+   "archive": "switch-ports-daily/rashevskyv--sotn-decomp",
+   "status": "Archived",
+   "note": "",
+   "latest_release_kept": "v0.8.265",
+   "head": "208af2459d125f4c63d1d12e4e7c6df79ca012ad",
+   "size_mb": 203.1,
+   "mirror_created": "2026-12-26"
   },
   {
    "pids": [],
@@ -18450,8 +18619,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "b1de93897525b1313848db00aedbaeeaacf8d24a",
-   "size_mb": 0.1,
+   "head": "f257fa3b02897e238710c4c3916ffde153cfd8ab",
+   "size_mb": 0.2,
    "mirror_created": "2026-12-31"
   },
   {
@@ -18472,8 +18641,8 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "18a3f00e3cd633398cd6ca0252120f627b8fdbbc",
-   "size_mb": 0.6,
+   "head": "3fcf280a6a481de6e8431748469875ac240ed83b",
+   "size_mb": 0.8,
    "mirror_created": "2026-12-31"
   },
   {
@@ -18483,20 +18652,9 @@
    "status": "Archived",
    "note": "",
    "latest_release_kept": "",
-   "head": "3007fe562cb32914809d56c9d5682ee11a5d8995",
-   "size_mb": 154.2,
+   "head": "85f18e938f43540f98f00e2fb843212b3414fab2",
+   "size_mb": 95.5,
    "mirror_created": "2026-12-19"
-  },
-  {
-   "pids": [],
-   "original": "SwitchGDX/pixelwheels-switchgdx",
-   "archive": "switch-ports-daily/SwitchGDX--pixelwheels-switchgdx",
-   "status": "Archived",
-   "note": "",
-   "latest_release_kept": "v0.22.0",
-   "head": "4491593b1639400c4d4cad14cd0e32aed0819247",
-   "size_mb": 57.9,
-   "mirror_created": "2027-01-01"
   },
   {
    "pids": [],
